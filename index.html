@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            display: grid;
+            height: 748px;
+            width: 748px;
+            background-color: #000;
+            grid-template-columns: 320px 198px 153px 50px;
+            grid-template-rows: 414px 130px 155px 22px;
+            gap: 9px;
+        }
+        .one{
+            background-color: #00FFFF;
+        }
+        .two{
+            background-color: #00BFFF;
+            grid-column: span 3;
+        }
+        .three{
+            background-color: #39FF14;
+            grid-row: span 2;
+        }
+        .four{
+            background-color: #7CFF00;
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        .five{
+            background-color: #FFFF33;
+            border-bottom: 10px solid black;
+        }
+        .six{
+            background-color: #FF1493;
+            grid-row: span 2;
+        }
+        .seven{
+            background-color: #B026FF;
+        }
+        .eight{
+            background-color: #FF5F1F;
+        }
+        .nine{
+            background-color: #FF073A;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+        <div class="four"></div>
+        <div class="five"></div>
+        <div class="six"></div>
+        <div class="seven"></div>
+        <div class="eight"></div>
+        <div class="nine"></div>
+    </div>
+</body>
+</html>
